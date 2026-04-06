@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mariem Baklouti 🌸🍓</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(135deg, #ff6b81, #ffb6c1, #ffc0cb);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px 0;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+.navbar a:hover {
+  color: #fffc00;
+}
+
+/* Page structure */
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 25px;
+  padding-top: 100px;
+  padding-bottom: 50px;
+  transition: transform 0.5s;
+}
+
+/* Title */
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px #ff3d6b, 0 0 15px #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Info boxes */
+.info-box {
+  background: rgba(255, 182, 193, 0.3);
+  border-radius: 20px;
+  padding: 15px 25px;
+  width: 90%;
+  max-width: 600px;
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.info-box:hover {
+  transform: scale(1.02) rotate(-0.5deg);
+  box-shadow: 0 0 25px #fff;
+}
+.info-box h2 {
+  margin: 10px 0 5px 0;
+  color: #fffcf2;
+  font-size: 20px;
+}
+.info-box p {
+  margin: 5px 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Button */
+.btn {
+  margin-top: 20px;
+  background: #ff3d6b;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(255,0,100,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px rgba(255,0,100,0.7);
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="#page1">Home | الرئيسية</a>
+  <a href="#page2">Skin Care | العناية بالبشرة</a>
+  <a href="#page3">Hair Care | العناية بالشعر</a>
+  <a href="#page4">Makeup | المكياج</a>
+  <a href="#page5">Healthy & Fitness | الصحة والرياضة</a>
+</div>
+
+<!-- Page 1 – Home -->
+<div class="page" id="page1">
+  <div class="title">🌸 Mariem’s Beauty & Life Tips | نصائح الجمال والحياة 🌸</div>
+
+  <div class="info-box">
+    <h2>Skin Care | العناية بالبشرة</h2>
+    <p>Discover detailed tips, recipes, and routines for glowing skin. | اكتشفي نصائح مفصلة، وصفات وروتين لبشرة مشرقة.</p>
+    <a class="btn" href="#page2">➡️ Go to Skin Care | الانتقال للعناية بالبشرة</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Hair Care | العناية بالشعر</h2>
+    <p>Learn how to care for your hair, use shampoos, masks, and styles. | تعلمي كيفية العناية بشعرك، استخدام الشامبو والماسكات والتسريحات.</p>
+    <a class="btn" href="#page3">➡️ Go to Hair Care | الانتقال للعناية بالشعر</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Makeup | المكياج</h2>
+    <p>Step-by-step makeup techniques, tools, and color tips. | خطوات المكياج، الأدوات، ونصائح الألوان لكل نوع بشرة.</p>
+    <a class="btn" href="#page4">➡️ Go to Makeup | الانتقال للمكياج</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Healthy & Fitness | الصحة والرياضة</h2>
+    <p>Diet tips, healthy recipes, and workouts for a better life. | نصائح الرجيم، وصفات صحية، وتمارين للحياة الصحية.</p>
+    <a class="btn" href="#page5">➡️ Go to Healthy & Fitness | الانتقال للصحة والرياضة</a>
+  </div>
+</div>
+
+<!-- Page 2 – Skin Care -->
+<div class="page" id="page2">
+  <div class="title">💧 Skin Care Tips | نصائح العناية بالبشرة 💧</div>
+
+  <div class="info-box">
+    <h2>Daily Routine | روتين يومي</h2>
+    <p>
+      English: Cleanse your face twice a day. Apply toner, moisturizer, and sunscreen. Use eye cream to reduce dark circles. Treat pimples carefully and hydrate regularly.
+      <br>
+      العربية: نظفي وجهك مرتين يوميًا. استخدمي التونر، المرطب، وكريم الشمس. ضعي كريم للعينين لتقليل الهالات. عالجي الحبوب بحذر ورطبي بشرتك بانتظام.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=skin+care+routine" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>For Oily Skin | للبشرة الدهنية</h2>
+    <p>
+      English: Use foaming cleansers, lightweight moisturizers, and clay masks. Avoid heavy creams and oily products.
+      <br>
+      العربية: استخدمي غسول رغوي، مرطبات خفيفة، وأقنعة الطين. تجنبي الكريمات الثقيلة والمنتجات الدهنية.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=skin+care+oily+skin" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>For Dry Skin | للبشرة الجافة</h2>
+    <p>
+      English: Use creamy cleansers, rich moisturizers, and hydrating masks. Apply oils for extra nourishment.
+      <br>
+      العربية: استخدمي غسول كريمي، مرطبات غنية، وأقنعة مرطبة. ضعي الزيوت لتغذية إضافية.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=skin+care+dry+skin" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <a class="btn" href="#page1">⬆️ Back to Home | العودة للرئيسية</a>
+</div>
+
+<!-- Page 3 – Hair Care -->
+<div class="page" id="page3">
+  <div class="title">🌺 Hair Care Tips | نصائح العناية بالشعر 🌺</div>
+
+  <div class="info-box">
+    <h2>Hair Washing | غسل الشعر</h2>
+    <p>
+      English: Use a shampoo suitable for your hair type. Massage scalp gently. Rinse thoroughly and follow with conditioner.
+      <br>
+      العربية: استخدمي شامبو مناسب لنوع شعرك. دلكي فروة الرأس بلطف. اشطفي جيدًا واتبعيه بالبلسم.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=hair+washing+tips" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Hair Masks | ماسكات الشعر</h2>
+    <p>
+      English: Apply nourishing masks weekly. For dry hair use oil masks; for oily hair use clay or light masks.
+      <br>
+      العربية: ضعي ماسكات مغذية أسبوعيًا. للشعر الجاف استخدمي ماسكات الزيت؛ للشعر الدهني استخدمي ماسكات خفيفة أو الطين.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=hair+mask+tips" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Styling & Care | التسريحات والعناية</h2>
+    <p>
+      English: Detangle hair gently. Avoid excessive heat. Use serums or leave-in creams to protect and shine hair.
+      <br>
+      العربية: فرقي الشعر بلطف. تجنبي الحرارة الزائدة. استخدمي السيروم أو الكريمات المرطبة لحماية ولمعان الشعر.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=hair+care+tips" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <a class="btn" href="#page1">⬆️ Back to Home | العودة للرئيسية</a>
+</div>
+
+<!-- Page 4 – Makeup -->
+<div class="page" id="page4">
+  <div class="title">💄 Makeup Tips | نصائح المكياج 💄</div>
+
+  <div class="info-box">
+    <h2>Foundation | كريم الأساس</h2>
+    <p>
+      English: Choose foundation matching your skin tone. Apply with sponge or brush evenly. Blend well around edges.
+      <br>
+      العربية: اختاري كريم أساس مطابق للون بشرتك. ضعيه بالسبونج أو الفرشاة بالتساوي. ادمجي جيدًا حول الحواف.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=foundation+makeup+tutorial" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Eyes | العيون</h2>
+    <p>
+      English: Apply eyeshadow according to eye shape and color. Use eyeliner and mascara. Highlight inner corners for brightness.
+      <br>
+      العربية: ضعي ظلال العيون حسب شكل العين ولونها. استخدمي الآيشادو والماسكارا. ابرزي الزوايا الداخلية للسطوع.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=eye+makeup+tutorial" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Lips & Blush | الشفاه والبلشر</h2>
+    <p>
+      English: Choose lip colors complementing your skin. Apply blush to the cheeks. Match shades with overall look.
+      <br>
+      العربية: اختاري ألوان الشفاه التي تناسب بشرتك. ضعي البلشر على الخدود. ضعي الظلال بما يتناسب مع الإطلالة.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=blush+lip+makeup+tutorial" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <a class="btn" href="#page1">⬆️ Back to Home | العودة للرئيسية</a>
+</div>
+
+<!-- Page 5 – Healthy & Fitness -->
+<div class="page" id="page5">
+  <div class="title">🥗 Healthy & Fitness | الصحة والرياضة 🏃‍♀️</div>
+
+  <div class="info-box">
+    <h2>Diet Tips | نصائح الرجيم</h2>
+    <p>
+      English: Eat balanced meals with vegetables, proteins, and healthy fats. Control portion sizes and avoid processed foods. Calculate daily calories for your goals.
+      <br>
+      العربية: تناولي وجبات متوازنة تحتوي على الخضروات، البروتينات، والدهون الصحية. تحكمي في حجم الوجبات وتجنبي الأطعمة المصنعة. احسبي السعرات اليومية لهدفك.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=healthy+diet+tips" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Healthy Recipes | وصفات صحية</h2>
+    <p>
+      English: Prepare salads, smoothies, and light meals. Include high-fiber and vitamin-rich foods. Snack on fruits and nuts.
+      <br>
+      العربية: حضري السلطات، العصائر، والوجبات الخفيفة. ضعي أطعمة غنية بالألياف والفيتامينات. تناولي الفواكه والمكسرات كوجبات خفيفة.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=healthy+recipes" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <div class="info-box">
+    <h2>Workouts | التمارين الرياضية</h2>
+    <p>
+      English: Include cardio, strength training, and stretching. Exercise 3-5 times per week. Focus on all major muscle groups.
+      <br>
+      العربية: ضمي تمارين الكارديو، القوة، والتمدد. مارسي الرياضة 3-5 مرات في الأسبوع. ركزي على جميع مجموعات العضلات الرئيسية.
+    </p>
+    <a class="btn" href="https://www.youtube.com/results?search_query=home+workouts" target="_blank">🎥 Watch Videos | شاهد الفيديوهات</a>
+  </div>
+
+  <a class="btn" href="#page1">⬆️ Back to Home | العودة للرئيسية</a>
+</div>
+
+</body>
+</html>
